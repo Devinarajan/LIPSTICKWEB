@@ -1,0 +1,29 @@
+h1 {
+  color: #c44569;
+  font-weight: 700;
+}
+
+h3 {
+  color: #333;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.lead {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.about-content p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.about-content ul {
+  margin-bottom: 30px;
+}
+
+.about-content li {
+  margin-bottom: 8px;
+}
